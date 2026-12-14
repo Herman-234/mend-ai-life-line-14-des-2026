@@ -1,8 +1,8 @@
 # Mend AI Life Line — One Line, Real Laughs: Life With AI Assistants
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
-[![rank](https://make.fun/badge/Herman-234/mend-ai-life-line-14-des-2026/rank.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
-[![reward](https://make.fun/badge/Herman-234/mend-ai-life-line-14-des-2026/reward.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+[![rank](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/Herman-234/mend-ai-life-line-14-des-2026/rank.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+[![reward](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/Herman-234/mend-ai-life-line-14-des-2026/reward.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
 
 > My AI knows my calendar, bank balance, and 3 a.m. secrets, but still asks 'Shall I proceed?' before deleting one spam email.
 
