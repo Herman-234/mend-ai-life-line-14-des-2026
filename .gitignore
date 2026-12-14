@@ -1,0 +1,11 @@
+kit.tar.gz
+kit.md
+kit/
+*-kit/
+output/
+__pycache__/
+*.pyc
+prompt.txt
+muse-usage*
+submit*
+.env
